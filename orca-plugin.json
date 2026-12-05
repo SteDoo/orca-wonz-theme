@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "wonz-theme",
   "name": "温致 WONZ v4.4",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "温致 WONZ.AI 品牌 v4.4 配色：深夜蓝/米白，琥珀强调。",
   "engines": {
     "orca": ">=1.4.246"
@@ -19,6 +19,18 @@
         "id": "wonz-light",
         "title": "温致 · 米白 Warm Mist",
         "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "wonz-terminal-dark",
+        "title": "温致 · 深夜终端",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "wonz-terminal-light",
+        "title": "温致 · 米白终端",
+        "path": "terminal/light.json"
       }
     ]
   }
